@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Busca de Usuários GitHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Buscar usuários no GitHub</h1>
+
+    <form class="formulario" id="formulario-busca">
+      <input
+        type="text"
+        id="campo-busca"
+        placeholder="Digite um nome de usuário"
+        autocomplete="off"
+      >
+      <button type="submit">Buscar</button>
+    </form>
+
+    <p class="mensagem" id="mensagem">Digite uma pesquisa e clique em buscar.</p>
+    <ul class="lista-usuarios" id="lista-usuarios"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
